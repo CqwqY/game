@@ -193,6 +193,29 @@
   .stat:nth-child(4) .circle{background:#fbe0de;transform:rotate(-2deg);}
   .stat .lab{font-weight:600;color:var(--kui-ink-soft);}
 
+  /* —— 游戏视频栏：沿用作业本底色与手绘贴纸边框 —— */
+  .video-board{position:relative;overflow:hidden;padding:12px;background:#dceafb;}
+  .video-frame{
+    position:relative;display:flex;align-items:center;justify-content:center;
+    min-height:clamp(220px,48vw,460px);overflow:hidden;
+    background:linear-gradient(135deg,#c7def8 0%,#eef4fc 48%,#d6f0de 100%);
+    border:3px solid var(--kui-ink);border-radius:12px 18px 14px 20px;
+    box-shadow:inset 0 0 0 5px rgba(255,255,255,.55);
+    text-align:center;
+  }
+  .video-frame:before,.video-frame:after{content:'';position:absolute;pointer-events:none;border:2px dashed rgba(31,78,140,.35);border-radius:50%;}
+  .video-frame:before{width:220px;height:220px;left:-70px;top:-95px;}
+  .video-frame:after{width:280px;height:280px;right:-100px;bottom:-150px;}
+  .video-placeholder{position:relative;z-index:1;max-width:560px;padding:26px 18px;}
+  .video-play{width:76px;height:76px;margin:0 auto 14px;display:flex;align-items:center;justify-content:center;
+    border:3px solid var(--kui-ink);border-radius:22px 16px 20px 14px;background:var(--kui-gold-hi);
+    box-shadow:5px 5px 0 var(--kui-ink);font-size:30px;color:var(--kui-ink);transform:rotate(-4deg);}
+  .video-placeholder h3{font-family:'Ma Shan Zheng',cursive;font-size:clamp(25px,4vw,36px);color:var(--kui-blue-deep);margin:0 0 6px;}
+  .video-placeholder p{margin:0 auto 18px;color:var(--kui-ink-soft);}
+  .video-caption{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:14px 6px 2px;color:var(--kui-ink-soft);font-size:14px;}
+  .video-caption strong{color:var(--kui-blue-deep);}
+  @media(max-width:560px){.video-board{padding:8px}.video-caption{padding:12px 3px 2px}}
+
   /* —— FAQ —— */
   details.qa{
     background:var(--card);border:3px solid var(--kui-ink);border-radius:14px 10px 14px 10px;
@@ -227,6 +250,7 @@
   <span class='brand'>花草中学</span>
   <a class='link' href='#why'>玩法</a>
   <a class='link' href='#modes'>模式</a>
+  <a class='link' href='#video'>游戏视频</a>
   <a class='link' href='#platforms'>平台</a>
   <a class='link' href='#faq'>问答</a>
   <span class='spacer'></span>
@@ -264,6 +288,24 @@
     <circle cx='54' cy='28' r='2' fill='#d9534f' stroke='none'/>
   </svg>
 </header>
+
+<section class='sec wrap' id='video'>
+  <h2>游戏视频</h2>
+  <div class='video-board sketch b'>
+    <div class='video-frame' aria-label='游戏视频预览区域'>
+      <div class='video-placeholder'>
+        <div class='video-play' aria-hidden='true'>▶</div>
+        <h3>花草中学 · 实机预览</h3>
+        <p>这里是游戏视频展示位。添加游戏实录视频后，就能在这里直接播放。</p>
+        <a class='btn' href='https://play.caiyz.dpdns.org' target='_blank' rel='noopener'>先进入游戏体验</a>
+      </div>
+    </div>
+    <div class='video-caption'>
+      <span><strong>校园探索 / 第一人称 3D</strong></span>
+      <span>视频位已预留 · 可接入 MP4 或视频平台链接</span>
+    </div>
+  </div>
+</section>
 
 <section class='sec wrap' id='why'>
   <h2>为什么好玩</h2>
